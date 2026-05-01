@@ -1,0 +1,89 @@
+.navbar {
+  width: 240px;
+  height: 100vh;
+  background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+  color: white;
+  padding: 20px 15px;
+  position: fixed;
+  border-right: 1px solid #222;
+  overflow: hidden; /* 🔥 important */
+}
+
+/* 🔥 LOGO BOX */
+.logo-box {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 10px 0 0 0;
+}
+
+/* 🔥 LOGO IMAGE */
+.logo-box img {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+/* 🔥 HOVER BLUE GLOW */
+.logo-box img:hover {
+  transform: scale(1.05);
+
+  filter: drop-shadow(0 0 4px #0793c2)
+          drop-shadow(0 0 8px #00bfff)
+          drop-shadow(0 0 10px #00bfff);
+}
+
+/* NAV LINKS */
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* LINK STYLE */
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 12px;
+  border-radius: 8px;
+
+  color: #ccc;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+  position: relative; /* 🔥 needed for before */
+}
+
+/* HOVER EFFECT 🔥 */
+nav a:hover {
+  background: #1f1f1f;
+  color: white;
+  transform: translateX(6px);
+}
+
+/* LEFT BORDER ANIMATION */
+nav a::before {
+  content: "";
+  width: 3px;
+  height: 0%;
+  background: #00ff99;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: 0.3s;
+}
+
+nav a:hover::before {
+  height: 100%;
+}
+
+/* ACTIVE */
+nav a.active {
+  background: #00ff9920;
+  color: #00ff99;
+}

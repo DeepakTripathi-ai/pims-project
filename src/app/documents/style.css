@@ -1,0 +1,108 @@
+.documents {
+  max-width: 950px;
+  margin: auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+
+/* 📁 CATEGORY */
+.category-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  border: 1px solid #eee;
+}
+
+.cat-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.cat-input input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.cat-input button {
+  background: black;
+  color: white;
+  padding: 10px 15px;
+}
+
+.cat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #fafafa;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* 📤 UPLOAD CARD */
+.upload-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  border: 1px solid #eee;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.upload-grid input,
+.upload-grid select {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.upload-btn {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* 📄 DOCS */
+.doc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.doc-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.actions a {
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+.actions button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+}

@@ -1,0 +1,130 @@
+
+/* GLOBAL */
+.home {
+  padding: 40px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  animation: slideDown 1s ease;
+}
+
+.hero p {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+  transform: scale(1.05);
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.4s;
+  animation: fadeUp 0.8s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: gray;
+}
+
+/* ABOUT */
+.about {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about h2 {
+  margin-bottom: 10px;
+}
+
+.about p {
+  color: gray;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* FUTURE */
+.future {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.future ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.future li {
+  margin-bottom: 8px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
